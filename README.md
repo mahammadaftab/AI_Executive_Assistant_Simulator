@@ -1,3 +1,15 @@
+---
+title: AI Executive Assistant Simulator
+emoji: "🤖"
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+sdk_version: "4.0.0"
+python_version: "3.10"
+app_file: ui/app.py
+pinned: false
+---
+
 # 🤖 AI Executive Assistant Simulator
 
 > **OpenEnv RL Environment** — An advanced reinforcement learning environment that simulates a smart executive assistant managing scheduling, inbox communication, and task prioritization.
